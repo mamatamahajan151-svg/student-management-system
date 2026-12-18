@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Management System</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+        <h1>Student Management System</h1>
+
+        <div class="dashboard">
+            <div class="card">
+                <h3>Total Students</h3>
+                <p id="totalStudents">0</p>
+            </div>
+
+            <div class="card">
+                <h3>Total Courses</h3>
+                <p id="totalCourses">0</p>
+            </div>
+        </div>
+
+        <div class="form-box">
+            <input type="text" id="studentName" placeholder="Enter Student Name">
+            <input type="text" id="rollNumber" placeholder="Enter Roll Number">
+            <input type="email" id="email" placeholder="Enter Email">
+            <input type="tel" id="phone" placeholder="Enter Phone Number">
+            <input type="text" id="course" placeholder="Enter Course">
+
+            <button class="primary-btn" onclick="addStudent()">Add Student</button>
+            <button id="cancelEditBtn" class="cancel-btn" onclick="cancelEdit()" style="display:none;">Cancel</button>
+        </div>
+
+        <h2>Student List</h2>
+        <input
+            type="text"
+            id="searchStudent"
+            placeholder="Search student by name or roll number"
+            onkeyup="searchStudent()"
+        >
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Name</th>
+                    <th>Roll Number</th>
+                    <th>Email</th>
+                    <th>Phone</th>
+                    <th>Course</th>
+                    <th>Action</th>
+                </tr>
+            </thead>
+
+            <tbody id="studentList">
+            </tbody>
+        </table>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
